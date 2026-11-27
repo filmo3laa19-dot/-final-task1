@@ -1,0 +1,117 @@
+:root {
+  --bg: #f4f7fb;
+  --bg-alt: #e8f0e8;
+  --primary: #1f4e79;
+  --primary-dark: #163a5a;
+  --accent: #2a9d8f;
+  --text: #222a35;
+  --card: #ffffff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Cairo", "Segoe UI", Tahoma, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.9;
+  font-size: 18px;
+  text-align: right;
+  transition: background 0.4s;
+}
+body.alt { background: var(--bg-alt); }
+
+.hero {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px 40px;
+}
+.hero h1 { font-size: 2.2rem; margin-bottom: 10px; }
+.subtitle { opacity: 0.9; margin-bottom: 20px; }
+
+.welcome {
+  margin-top: 18px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  min-height: 1.8em;
+}
+
+.btn {
+  background: #fff;
+  color: var(--primary);
+  border: 2px solid #fff;
+  padding: 10px 26px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s, color 0.2s;
+}
+.btn:hover { transform: translateY(-2px); background: var(--primary-dark); color: #fff; }
+
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+  border-color: var(--primary);
+}
+.btn-outline:hover { background: var(--primary); color: #fff; }
+
+.toolbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px 30px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 25px 30px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  border-right: 6px solid var(--accent);
+}
+.card h2 {
+  color: var(--primary);
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+.card p { margin-bottom: 12px; text-align: justify; }
+.card ul { padding-right: 25px; }
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+  border-radius: 10px;
+}
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 12px; border: 1px solid #d5dde6; text-align: center; }
+th { background: var(--primary); color: #fff; }
+tr:nth-child(even) td { background: #f1f6fb; }
+
+.hidden { display: none; }
+
+footer {
+  background: var(--primary-dark);
+  color: #fff;
+  text-align: center;
+  padding: 18px;
+}
+
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .hero h1 { font-size: 1.6rem; }
+  .card { padding: 18px; }
+}
